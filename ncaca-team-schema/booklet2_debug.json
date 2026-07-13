@@ -1,0 +1,856 @@
+[
+  {
+    "booklet": "2",
+    "qnum": 1,
+    "subject_section": "English",
+    "stem": "Hassan reads a notice saying the school bus will now leave at 6:45 a.m. instead of 7:15 a.m. What has the notice mainly told him?",
+    "options": {
+      "A": "The bus route has been changed.",
+      "B": "The bus will stop running on Mondays.",
+      "C": "The bus fare has increased.",
+      "D": "The bus will now leave earlier than before."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 2,
+    "subject_section": "English",
+    "stem": "A group debate at Hassan's school has run out of time and a decision has been reached. As the chairperson, which sentence best CLOSES the discussion politely?",
+    "options": {
+      "A": "\"We have agreed on our plan; thank you for your contributions, this meeting is closed.\"",
+      "B": "\"Why are you all still arguing about this?\"",
+      "C": "\"Start again from the beginning, please.\"",
+      "D": "\"I do not care what any of you think.\""
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 3,
+    "subject_section": "English",
+    "stem": "Fatma is describing the traditional dhow to visiting students. Which description presents the subject most clearly and in a logical order?",
+    "options": {
+      "A": "\"A dhow has a triangular sail called a lateen, a long wooden hull, and a single mast set near the front.\"",
+      "B": "\"Dhows, sails, water, wood --- all of that together somehow.\"",
+      "C": "\"It is the kind of thing you see, you know, near the sea.\" Radio bulletin (heard on the morning news): \"A dhow is a boat and boats float and it is very old.\" \"Good morning. The Indian Ocean off Zanzibar will be calm until midday, then strong winds are expected from the afternoon. Fishermen are advised to return to shore before 1:00 p.m.\""
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 4,
+    "subject_section": "English",
+    "stem": "A fisherman listening to this bulletin most needs to remember which single instruction?",
+    "options": {
+      "A": "The bulletin was on the radio.",
+      "B": "It is morning now.",
+      "C": "The ocean is near Zanzibar."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 5,
+    "subject_section": "English",
+    "stem": "Relating this text to real life, what lesson does Omar's decision best illustrate?",
+    "options": {
+      "A": "Rice is the only useful crop in Zanzibar.",
+      "B": "Rain is never important for any work.",
+      "C": "Adapting to new livelihoods can help families cope with hardship."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 6,
+    "subject_section": "English",
+    "stem": "According to the passage, one main aim of the EAC is to:",
+    "options": {
+      "A": "make local products cheaper through reduced taxes.",
+      "B": "stop businesses from trading abroad.",
+      "C": "close the borders between member states. Ferry timetable (extract): Stone Town -- Dar es Salaam: 07:00 (Express), 09:30 (Standard), 12:45 (Express), 16:00 (Standard). increase import taxes between members."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 7,
+    "subject_section": "English",
+    "stem": "Scan the timetable: which is the LAST departure of the day?",
+    "options": {
+      "A": "12:45 Express",
+      "B": "16:00 Standard",
+      "C": "07:00 Express",
+      "D": "09:30 Standard"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 8,
+    "subject_section": "English",
+    "stem": "In a letter to a newspaper, Maryam wishes to express her view on littering in Stone Town. Which sentence expresses her opinion most clearly and at length?",
+    "options": {
+      "A": "\"Stone Town, well, you know how it is.\"",
+      "B": "\"I believe that careless littering damages the beauty of Stone Town and discourages the visitors our economy depends on.\"",
+      "C": "\"Rubbish.\" Poem (original extract): \"There is rubbish.\" The clove tree bends but does not break, Though monsoon winds may roar; It bows its head to let them pass, Then stands as tall once more."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 9,
+    "subject_section": "English",
+    "stem": "What message does this poem most clearly convey?",
+    "options": {
+      "A": "Farmers should stop growing cloves.",
+      "B": "Flexibility and resilience help one survive difficult times.",
+      "C": "Clove trees should be cut down before storms. Literary passage (original extract): \"The market roared like a living thing --- voices rising and falling in waves, the clatter of brass, the sharp song of the spice sellers cutting through the heat.\" Winds are stronger than all trees."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 10,
+    "subject_section": "English",
+    "stem": "The phrase \"roared like a living thing\" is an example of which literary device?",
+    "options": {
+      "A": "Rhyme",
+      "B": "Spelling error",
+      "C": "Simile",
+      "D": "Pure fact"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 11,
+    "subject_section": "Kiswahili",
+    "stem": "Soma sentensi: \"Fatma alinunua samaki sokoni kisha akarudi nyumbani kupika.\" Ni kitendo gani kilichotokea MWISHO?",
+    "options": {
+      "A": "Kwenda sokoni.",
+      "B": "Kuondoka nyumbani.",
+      "C": "Kununua samaki.",
+      "D": "Kupika nyumbani."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 12,
+    "subject_section": "Kiswahili",
+    "stem": "Chagua sentensi yenye matumizi sahihi ya ngeli ya nomino katika Kiswahili sanifu.",
+    "options": {
+      "A": "Watoto unacheza uwanjani.",
+      "B": "Watoto wanacheza uwanjani.",
+      "C": "Watoto kicheza uwanjani. Mazungumzo (kwenye duka): Mteja: \"Karanga kilo moja ni shilingi ngapi?\" Muuzaji: \"Kilo moja ni shilingi elfu mbili, lakini ukinunua kilo tatu nitakupunguzia.\" Watoto inacheza uwanjani."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 13,
+    "subject_section": "Kiswahili",
+    "stem": "Muuzaji anaahidi nini ikiwa mteja atanunua kilo tatu?",
+    "options": {
+      "A": "Hatamuuzia kabisa.",
+      "B": "Atampa karanga bure.",
+      "C": "Atampunguzia bei.",
+      "D": "Atamwongezea kilo moja."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 14,
+    "subject_section": "Kiswahili",
+    "stem": "Unapoandika barua, ni kipi kati ya hivi kinachopaswa kuandikwa MWANZONI mwa barua rasmi?",
+    "options": {
+      "A": "Anuani ya mwandishi na tarehe.",
+      "B": "Sahihi ya mwandishi.",
+      "C": "Salamu za mwisho."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 15,
+    "subject_section": "Kiswahili",
+    "stem": "Faida gani iliyopatikana kutokana na uamuzi wa kamati?",
+    "options": {
+      "A": "Wanakijiji waliacha uvuvi.",
+      "B": "Mikoko ililinda ufuko dhidi ya mmomonyoko.",
+      "C": "Kijiji kiliongeza idadi ya nyumba.",
+      "D": "Maji ya bahari yalitoweka."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 16,
+    "subject_section": "Kiswahili",
+    "stem": "Katika sentensi \"Watoto wanacheza uwanjani furaha,\" neno \"uwanjani\" ni aina gani ya neno?",
+    "options": {
+      "A": "Kielezi (cha mahali)",
+      "B": "Kiwakilishi",
+      "C": "Kitenzi",
+      "D": "Kivumishi"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 17,
+    "subject_section": "Kiswahili",
+    "stem": "Wakati wa ukoloni, ni njia ipi iliyochangia kwa kiasi kikubwa kuenea kwa Kiswahili Afrika Mashariki?",
+    "options": {
+      "A": "Kufungwa kwa njia za biashara.",
+      "B": "Shughuli za biashara, utawala na elimu.",
+      "C": "Kupigwa marufuku kwa lugha zote.",
+      "D": "Kupungua kwa watu wa pwani."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 18,
+    "subject_section": "Kiswahili",
+    "stem": "Tanzu kuu tatu za fasihi ni zipi?",
+    "options": {
+      "A": "Ushairi, tamthiliya na riwaya (hadithi).",
+      "B": "Insha, ripoti na shairi.",
+      "C": "Methali, vitendawili na nyimbo pekee. Ubeti wa shairi (mfano asilia): Mkarafuu hujipinda, hauvunjiki kwa pepo, Huinama, huyaacha, kisha husimama tena. Riwaya, gazeti na barua."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 19,
+    "subject_section": "Kiswahili",
+    "stem": "Ujumbe mkuu wa ubeti huu ni upi?",
+    "options": {
+      "A": "Pepo zina nguvu kuliko miti yote.",
+      "B": "Miti ya mikarafuu inapaswa kukatwa.",
+      "C": "Wakulima waache kulima mikarafuu. Kipande cha fasihi (mfano asilia): \"Soko lilinguruma kama kiumbe hai --- sauti zikipanda na kushuka kama mawimbi, mlio wa shaba, na nyimbo kali za wachuuza viungo zikipenya jotoni.\" Ustahimilivu na unyumbufu husaidia kustahimili dhiki."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 20,
+    "subject_section": "Kiswahili",
+    "stem": "Tamathali ya usemi \"lilinguruma kama kiumbe hai\" ni ya aina gani?",
+    "options": {
+      "A": "Sitiari",
+      "B": "Tabaini",
+      "C": "Tashibiha (mlinganisho)",
+      "D": "Takriri"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 21,
+    "subject_section": "Mathematics",
+    "stem": "A point P has coordinates (3, 4). What is the distance of P from the origin (0, 0)?",
+    "options": {
+      "A": "5 units",
+      "B": "12 units",
+      "C": "25 units",
+      "D": "7 units"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 22,
+    "subject_section": "Mathematics",
+    "stem": "Two boats are anchored at points (2, 4) and (8, 10) on a coordinate grid of the harbour. What are the coordinates of the midpoint between them?",
+    "options": {
+      "A": "(10, 14)",
+      "B": "(3, 3)",
+      "C": "(6, 7)",
+      "D": "(5, 7)"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 23,
+    "subject_section": "Mathematics",
+    "stem": "A line has gradient 3. What is the gradient of a line PERPENDICULAR to it?",
+    "options": {
+      "A": "−1/3",
+      "B": "3",
+      "C": "1/3",
+      "D": "−3"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 24,
+    "subject_section": "Mathematics",
+    "stem": "What is the value of sin 90°?",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "−1",
+      "D": "0.5"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 25,
+    "subject_section": "Mathematics",
+    "stem": "What is the minimum value of the function y = sin x?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "0",
+      "D": "−1"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 26,
+    "subject_section": "Mathematics",
+    "stem": "A cylindrical water tank has radius 7 m and height 10 m. Taking π = 22/7, find its volume.",
+    "options": {
+      "A": "3,080 m3",
+      "B": "1,540 m3",
+      "C": "154 m3",
+      "D": "770 m3"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 27,
+    "subject_section": "Mathematics",
+    "stem": "When a cube is drawn using oblique projection, how is the front face represented?",
+    "options": {
+      "A": "As a true (actual-size) square",
+      "B": "As a triangle",
+      "C": "At half its real size",
+      "D": "As a circle"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 28,
+    "subject_section": "Mathematics",
+    "stem": "A ladder leans against a vertical wall, making an angle of 60° with the horizontal ground. What is the angle between the ladder and the wall?",
+    "options": {
+      "A": "90°",
+      "B": "45°",
+      "C": "30°",
+      "D": "60°"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 29,
+    "subject_section": "Mathematics",
+    "stem": "In a triangle, sides a = 3 and b = 4 meet at an included angle C = 90°. Using cZ = aZ + bZ − 2ab·cos C, find side c.",
+    "options": {
+      "A": "25",
+      "B": "7",
+      "C": "5",
+      "D": "12"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 30,
+    "subject_section": "Mathematics",
+    "stem": "Find the magnitude (length) of the vector (3, 4).",
+    "options": {
+      "A": "5",
+      "B": "12",
+      "C": "25",
+      "D": "7"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 31,
+    "subject_section": "Mathematics",
+    "stem": "Find the determinant of the matrix [[1, 2], [3, 4]].",
+    "options": {
+      "A": "−10",
+      "B": "−2",
+      "C": "10",
+      "D": "2"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 32,
+    "subject_section": "Mathematics",
+    "stem": "The matrix [[0, −1], [1, 0]] represents a rotation about the origin. Through what angle does it rotate a point?",
+    "options": {
+      "A": "45°",
+      "B": "360°",
+      "C": "180°",
+      "D": "90°"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 33,
+    "subject_section": "Mathematics",
+    "stem": "A craft basket holds 3 red beads and 2 blue beads. If one bead is picked at random, what is the probability that it is red?",
+    "options": {
+      "A": "1/5",
+      "B": "3/2",
+      "C": "3/5",
+      "D": "2/5"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 34,
+    "subject_section": "Social Science",
+    "stem": "The Mediterranean climate is especially suitable for growing which crops?",
+    "options": {
+      "A": "Oranges, lemons and grapes.",
+      "B": "Rice and sugarcane.",
+      "C": "Cocoa and rubber.",
+      "D": "Wheat in tropical swamps."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 35,
+    "subject_section": "Social Science",
+    "stem": "Which natural region is characterised by a hot, dry climate and very sparse vegetation?",
+    "options": {
+      "A": "Equatorial forest",
+      "B": "Temperate grassland",
+      "C": "Mangrove swamp",
+      "D": "Desert region"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 36,
+    "subject_section": "Social Science",
+    "stem": "In geographical research, a questionnaire is best described as a tool for:",
+    "options": {
+      "A": "storing soil samples.",
+      "B": "collecting data from respondents.",
+      "C": "measuring rainfall.",
+      "D": "drawing physical maps."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 37,
+    "subject_section": "Social Science",
+    "stem": "Rapid rural-to-urban migration in towns such as Zanzibar City most often results in:",
+    "options": {
+      "A": "a fall in the urban population.",
+      "B": "overcrowding and pressure on urban services.",
+      "C": "an immediate rise in rural population.",
+      "D": "an end to all farming activities."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 38,
+    "subject_section": "Social Science",
+    "stem": "Which measure is MOST effective in controlling deforestation?",
+    "options": {
+      "A": "Banning all rainfall.",
+      "B": "Increasing charcoal burning.",
+      "C": "Afforestation and tree-planting programmes.",
+      "D": "Clearing more forest for farms."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 39,
+    "subject_section": "Social Science",
+    "stem": "Coping with stress in a healthy way is an example of:",
+    "options": {
+      "A": "a historical event.",
+      "B": "a financial transaction.",
+      "C": "a life skill.",
+      "D": "a geographical method."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 40,
+    "subject_section": "Social Science",
+    "stem": "National celebrations such as Union Day (26th April) mainly help to:",
+    "options": {
+      "A": "discourage citizens from working.",
+      "B": "promote disunity among regions.",
+      "C": "replace all local cultures.",
+      "D": "strengthen national identity and unity."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 41,
+    "subject_section": "Social Science",
+    "stem": "Preserving traditional dances, crafts and the Swahili heritage of Zanzibar helps to:",
+    "options": {
+      "A": "discourage tourism.",
+      "B": "maintain and pass on cultural heritage.",
+      "C": "destroy national identity.",
+      "D": "erase historical memory."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 42,
+    "subject_section": "Social Science",
+    "stem": "A NEGATIVE effect of globalisation on local culture is:",
+    "options": {
+      "A": "the gradual erosion of local traditions and values.",
+      "B": "a fall in the use of the internet.",
+      "C": "the complete isolation of communities.",
+      "D": "the strengthening of indigenous languages."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 43,
+    "subject_section": "Social Science",
+    "stem": "At a personal level, one good way to reduce the negative effects of globalisation is to:",
+    "options": {
+      "A": "value and preserve one's culture while adopting useful ideas selectively.",
+      "B": "abandon one's own culture entirely.",
+      "C": "copy foreign behaviour without thought.",
+      "D": "refuse all new technology."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 44,
+    "subject_section": "Social Science",
+    "stem": "TANU, led by Julius Nyerere, was formed mainly to:",
+    "options": {
+      "A": "strengthen colonial rule.",
+      "B": "achieve the independence of Tanganyika.",
+      "C": "divide the people along tribal lines.",
+      "D": "promote the slave trade."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 45,
+    "subject_section": "Social Science",
+    "stem": "Which strategy helped African nationalists to unite people against colonial rule?",
+    "options": {
+      "A": "Banning local languages.",
+      "B": "Supporting forced labour.",
+      "C": "Discouraging people from meeting.",
+      "D": "Holding mass rallies and giving political education."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 46,
+    "subject_section": "Social Science",
+    "stem": "The Great Depression of 1929 began in which country?",
+    "options": {
+      "A": "Tanganyika",
+      "B": "Zanzibar",
+      "C": "The United States of America",
+      "D": "Kenya"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 47,
+    "subject_section": "Social Science",
+    "stem": "After the 1964 revolution, the Zanzibar government placed strong emphasis on:",
+    "options": {
+      "A": "providing free education and health services to citizens.",
+      "B": "ending all social services.",
+      "C": "restoring the rule of the Sultan.",
+      "D": "reducing access to schools."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 48,
+    "subject_section": "Social Science",
+    "stem": "The African Union (AU) was established mainly to:",
+    "options": {
+      "A": "increase colonial control of Africa.",
+      "B": "stop trade between African nations.",
+      "C": "promote unity and cooperation among African states.",
+      "D": "divide African countries."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 49,
+    "subject_section": "Biology",
+    "stem": "Fishermen salt and dry their fish when there is no electricity. This preserves the fish mainly by:",
+    "options": {
+      "A": "increasing the temperature.",
+      "B": "adding vitamins.",
+      "C": "adding more bacteria.",
+      "D": "removing moisture so bacteria cannot grow."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 50,
+    "subject_section": "Biology",
+    "stem": "Eating fruits rich in vitamin C, such as oranges, helps to prevent the deficiency disease:",
+    "options": {
+      "A": "rickets.",
+      "B": "goitre.",
+      "C": "night blindness.",
+      "D": "scurvy."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 51,
+    "subject_section": "Biology",
+    "stem": "In a seed-germination experiment, seeds kept completely dry fail to germinate. This shows that germination requires:",
+    "options": {
+      "A": "salt.",
+      "B": "water.",
+      "C": "darkness only.",
+      "D": "carbon dioxide only."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 52,
+    "subject_section": "Biology",
+    "stem": "Benedict's solution is heated with a food sample and turns brick-red. This indicates the presence of:",
+    "options": {
+      "A": "protein.",
+      "B": "fat.",
+      "C": "reducing sugar.",
+      "D": "starch."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 53,
+    "subject_section": "Biology",
+    "stem": "Artificial insemination of cattle is used mainly to:",
+    "options": {
+      "A": "make all cattle identical to wild animals.",
+      "B": "reduce the number of healthy calves.",
+      "C": "spread the desirable genes of superior bulls widely.",
+      "D": "stop cows from producing milk."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 54,
+    "subject_section": "Biology",
+    "stem": "To raise crop production, a farmer is advised to plant improved (hybrid) seed varieties because they:",
+    "options": {
+      "A": "always fail to germinate.",
+      "B": "give higher yields and better disease resistance.",
+      "C": "need no water at all.",
+      "D": "produce no grain."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 55,
+    "subject_section": "Biology",
+    "stem": "Genetic counselling in a community mainly helps to:",
+    "options": {
+      "A": "give accurate information that reduces blame and conflict over inherited conditions.",
+      "B": "encourage superstition about diseases.",
+      "C": "hide medical information from families.",
+      "D": "increase discrimination against the sick."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 56,
+    "subject_section": "Biology",
+    "stem": "Understanding that albinism is an inherited recessive condition --- not a curse --- mainly helps society to:",
+    "options": {
+      "A": "avoid all contact with such people.",
+      "B": "stop teaching genetics in schools.",
+      "C": "blame the affected families.",
+      "D": "protect and accept people with albinism and reduce stigma."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 57,
+    "subject_section": "Biology",
+    "stem": "A positive attitude towards people living with HIV and AIDS should include:",
+    "options": {
+      "A": "care, support and freedom from discrimination.",
+      "B": "blaming and avoiding them.",
+      "C": "denying them medical help.",
+      "D": "isolation and rejection."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 58,
+    "subject_section": "Biology",
+    "stem": "Knowing one's HIV status early through VCT helps a person mainly to:",
+    "options": {
+      "A": "stop eating healthy food.",
+      "B": "begin care and treatment early and avoid spreading the virus.",
+      "C": "ignore medical advice.",
+      "D": "hide from the community."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 59,
+    "subject_section": "Biology",
+    "stem": "Snakes, lizards and crocodiles, which have dry scaly skin, belong to the class:",
+    "options": {
+      "A": "Mammalia.",
+      "B": "Aves.",
+      "C": "Reptilia.",
+      "D": "Amphibia."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 60,
+    "subject_section": "Biology",
+    "stem": "Which shows the correct order of classification from the LARGEST to a smaller group?",
+    "options": {
+      "A": "Kingdom → Phylum → Class",
+      "B": "Class → Phylum → Kingdom",
+      "C": "Phylum → Kingdom → Class",
+      "D": "Class → Kingdom → Phylum"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 49,
+    "subject_section": "Computer Studies",
+    "stem": "In this schema, which field is most suitable to act as the PRIMARY KEY?",
+    "options": {
+      "A": "StudentID",
+      "B": "Name",
+      "C": "Class",
+      "D": "DateOfBirth"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 50,
+    "subject_section": "Computer Studies",
+    "stem": "To list only the students who are in Form Four, you would create a:",
+    "options": {
+      "A": "publication.",
+      "B": "spreadsheet chart.",
+      "C": "slide show.",
+      "D": "query."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 51,
+    "subject_section": "Computer Studies",
+    "stem": "Which application software is designed mainly for managing databases?",
+    "options": {
+      "A": "Microsoft PowerPoint",
+      "B": "Microsoft Access",
+      "C": "Microsoft Publisher",
+      "D": "Media Player"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 52,
+    "subject_section": "Computer Studies",
+    "stem": "Arranging records in a table from A to Z by name is known as:",
+    "options": {
+      "A": "deleting.",
+      "B": "merging.",
+      "C": "printing.",
+      "D": "sorting."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 53,
+    "subject_section": "Computer Studies",
+    "stem": "The visual effect applied as one slide changes to the next is called a:",
+    "options": {
+      "A": "transition.",
+      "B": "macro.",
+      "C": "primary key.",
+      "D": "field."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 54,
+    "subject_section": "Computer Studies",
+    "stem": "Effects that make text or objects move WITHIN a single slide are called:",
+    "options": {
+      "A": "animations.",
+      "B": "queries.",
+      "C": "footnotes.",
+      "D": "filters."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 55,
+    "subject_section": "Computer Studies",
+    "stem": "Which view allows the presenter to read speaker's notes while presenting?",
+    "options": {
+      "A": "Design grid",
+      "B": "Datasheet view",
+      "C": "Print preview",
+      "D": "Presenter (notes) view"
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 56,
+    "subject_section": "Computer Studies",
+    "stem": "Good practice when designing a presentation is to:",
+    "options": {
+      "A": "fill each slide with as much text as possible.",
+      "B": "change fonts and colours randomly on every slide.",
+      "C": "use clear headings and a consistent design throughout.",
+      "D": "avoid any headings."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 57,
+    "subject_section": "Computer Studies",
+    "stem": "To produce a school newsletter with columns, headings and images, the most suitable tool is:",
+    "options": {
+      "A": "a media player.",
+      "B": "desktop publishing software.",
+      "C": "a calculator program.",
+      "D": "an antivirus program."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 58,
+    "subject_section": "Computer Studies",
+    "stem": "Adjusting the arrangement and spacing of text and pictures on a page is referred to as:",
+    "options": {
+      "A": "sorting.",
+      "B": "querying.",
+      "C": "page layout (formatting).",
+      "D": "compiling."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 59,
+    "subject_section": "Computer Studies",
+    "stem": "Which of the following is the best example of multimedia content?",
+    "options": {
+      "A": "A plain text document only.",
+      "B": "A video clip with narration and background music.",
+      "C": "An empty database table.",
+      "D": "A single black-and-white photograph."
+    }
+  },
+  {
+    "booklet": "2",
+    "qnum": 60,
+    "subject_section": "Computer Studies",
+    "stem": "Which of the following is an audio file format used in multimedia?",
+    "options": {
+      "A": "ACCDB",
+      "B": "XLSX",
+      "C": "MP3",
+      "D": "DOCX"
+    }
+  }
+]

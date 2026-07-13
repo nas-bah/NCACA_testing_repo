@@ -1,0 +1,433 @@
+booklet,qnum,subject,question_id,competency_id,correct_option,confidence,method
+1,1,English,F4-B1-Q01-ENG,E-B1,A,1.0,exact
+1,2,English,F4-B1-Q02-ENG,E-A1,A,1.0,exact
+1,3,English,F4-B1-Q03-ENG,E-A2,C,1.0,exact
+1,4,English,F4-B1-Q04-ENG,E-A3,B,1.0,exact
+1,5,English,F4-B1-Q05-ENG,E-B1,B,1.0,exact
+1,6,English,F4-B1-Q06-ENG,E-B2,D,1.0,exact
+1,7,English,F4-B1-Q07-ENG,E-B3,C,1.0,exact
+1,8,English,F4-B1-Q08-ENG,E-C1,D,1.0,exact
+1,9,English,F4-B1-Q09-ENG,E-C1,B,1.0,exact
+1,10,English,F4-B1-Q10-ENG,E-C2,A,1.0,exact
+1,11,Kiswahili,F4-B1-Q11-KIS,K-B1,A,1.0,exact
+1,12,Kiswahili,F4-B1-Q12-KIS,K-A1,,1.0,exact
+1,13,Kiswahili,F4-B1-Q13-KIS,K-A2,B,1.0,exact
+1,14,Kiswahili,F4-B1-Q14-KIS,K-A3,A,1.0,exact
+1,15,Kiswahili,F4-B1-Q15-KIS,K-B1,A,1.0,exact
+1,16,Kiswahili,F4-B1-Q16-KIS,K-B2,A,1.0,exact
+1,17,Kiswahili,F4-B1-Q17-KIS,K-B3,D,1.0,exact
+1,18,Kiswahili,F4-B1-Q18-KIS,K-C1,C,1.0,exact
+1,19,Kiswahili,F4-B1-Q19-KIS,K-C1,B,1.0,exact
+1,20,Kiswahili,F4-B1-Q20-KIS,K-C2,B,1.0,exact
+1,1,Mathematics,F4-B1-Q01-MAT,M-A1,A,1.0,exact
+1,2,Mathematics,F4-B1-Q02-MAT,M-A1,C,1.0,exact
+1,3,Mathematics,F4-B1-Q03-MAT,M-A1,B,1.0,exact
+1,4,Mathematics,F4-B1-Q04-MAT,M-A2,A,1.0,exact
+1,5,Mathematics,F4-B1-Q05-MAT,M-A2,B,1.0,exact
+1,6,Mathematics,F4-B1-Q06-MAT,M-B1,,1.0,exact
+1,7,Mathematics,F4-B1-Q07-MAT,M-B1,,1.0,exact
+1,8,Mathematics,F4-B1-Q08-MAT,M-B2,D,1.0,exact
+1,9,Mathematics,F4-B1-Q09-MAT,M-B3,A,1.0,exact
+1,10,Mathematics,F4-B1-Q10-MAT,M-C1,A,1.0,exact
+1,11,Mathematics,F4-B1-Q11-MAT,M-C1,B,1.0,exact
+1,12,Mathematics,F4-B1-Q12-MAT,M-C2,B,1.0,exact
+1,13,Mathematics,F4-B1-Q13-MAT,M-C3,D,1.0,exact
+1,14,Social Science,F4-B1-Q14-SOC,SS-A1,D,1.0,exact
+1,15,Social Science,F4-B1-Q15-SOC,SS-A1,C,1.0,exact
+1,16,Social Science,F4-B1-Q16-SOC,SS-A2,D,1.0,exact
+1,17,Social Science,F4-B1-Q17-SOC,SS-A3,A,1.0,exact
+1,18,Social Science,F4-B1-Q18-SOC,SS-A4,B,1.0,exact
+1,19,Social Science,F4-B1-Q19-SOC,SS-B1,B,1.0,exact
+1,20,Social Science,F4-B1-Q20-SOC,SS-B1,A,1.0,exact
+1,21,Social Science,F4-B1-Q21-SOC,SS-B2,C,1.0,exact
+1,22,Social Science,F4-B1-Q22-SOC,SS-B2,A,1.0,exact
+1,23,Social Science,F4-B1-Q23-SOC,SS-B3,B,1.0,exact
+1,24,Social Science,F4-B1-Q24-SOC,SS-C1,D,1.0,exact
+1,25,Social Science,F4-B1-Q25-SOC,SS-C1,B,1.0,exact
+1,26,Social Science,F4-B1-Q26-SOC,SS-C2,C,1.0,exact
+1,27,Social Science,F4-B1-Q27-SOC,SS-C3,C,1.0,exact
+1,28,Social Science,F4-B1-Q28-SOC,SS-C4,A,1.0,exact
+1,29,Biology,F4-B1-Q29-BIO,BIO-A1,A,1.0,exact
+1,30,Biology,F4-B1-Q30-BIO,BIO-A1,B,1.0,exact
+1,31,Biology,F4-B1-Q31-BIO,BIO-A2,A,1.0,exact
+1,32,Biology,F4-B1-Q32-BIO,BIO-A2,C,1.0,exact
+1,33,Biology,F4-B1-Q33-BIO,BIO-B1,D,1.0,exact
+1,34,Biology,F4-B1-Q34-BIO,BIO-B1,B,1.0,exact
+1,35,Biology,F4-B1-Q35-BIO,BIO-B2,D,1.0,exact
+1,36,Biology,F4-B1-Q36-BIO,BIO-B2,C,1.0,exact
+1,37,Biology,F4-B1-Q37-BIO,BIO-C1,C,1.0,exact
+1,38,Biology,F4-B1-Q38-BIO,BIO-C1,D,1.0,exact
+1,39,Biology,F4-B1-Q39-BIO,BIO-C2,B,1.0,exact
+1,40,Biology,F4-B1-Q40-BIO,BIO-C2,A,1.0,exact
+1,49,Computer Studies,F4-B1-Q49-COM,COMP-A1,A,1.0,exact
+1,50,Computer Studies,F4-B1-Q50-COM,COMP-A1,D,1.0,exact
+1,51,Computer Studies,F4-B1-Q51-COM,COMP-A1,B,1.0,exact
+1,52,Computer Studies,F4-B1-Q52-COM,COMP-A1,A,1.0,exact
+1,53,Computer Studies,F4-B1-Q53-COM,COMP-B1,D,1.0,exact
+1,54,Computer Studies,F4-B1-Q54-COM,COMP-B1,C,1.0,exact
+1,55,Computer Studies,F4-B1-Q55-COM,COMP-B1,A,1.0,exact
+1,56,Computer Studies,F4-B1-Q56-COM,COMP-B1,D,1.0,exact
+1,57,Computer Studies,F4-B1-Q57-COM,COMP-C1,B,1.0,exact
+1,58,Computer Studies,F4-B1-Q58-COM,COMP-C1,B,1.0,exact
+1,59,Computer Studies,F4-B1-Q59-COM,COMP-C2,C,1.0,exact
+1,60,Computer Studies,F4-B1-Q60-COM,COMP-C2,C,1.0,exact
+2,1,English,F4-B2-Q01-ENG,E-B1,D,1.0,exact
+2,2,English,F4-B2-Q02-ENG,E-A1,A,1.0,exact
+2,3,English,F4-B2-Q03-ENG,E-A2,A,1.0,exact
+2,4,English,F4-B2-Q04-ENG,E-A3,,1.0,exact
+2,5,English,F4-B2-Q05-ENG,E-B1,C,1.0,exact
+2,6,English,F4-B2-Q06-ENG,E-B2,A,1.0,exact
+2,7,English,F4-B2-Q07-ENG,E-B3,B,1.0,exact
+2,8,English,F4-B2-Q08-ENG,E-C1,B,1.0,exact
+2,9,English,F4-B2-Q09-ENG,E-C2,B,1.0,exact
+2,10,English,F4-B2-Q10-ENG,E-C2,C,1.0,exact
+2,11,Kiswahili,F4-B2-Q11-KIS,K-B1,D,1.0,exact
+2,12,Kiswahili,F4-B2-Q12-KIS,K-A1,B,1.0,exact
+2,13,Kiswahili,F4-B2-Q13-KIS,K-A2,C,1.0,exact
+2,14,Kiswahili,F4-B2-Q14-KIS,K-A3,A,1.0,exact
+2,15,Kiswahili,F4-B2-Q15-KIS,K-B1,B,1.0,exact
+2,16,Kiswahili,F4-B2-Q16-KIS,K-B2,A,1.0,exact
+2,17,Kiswahili,F4-B2-Q17-KIS,K-B3,B,1.0,exact
+2,18,Kiswahili,F4-B2-Q18-KIS,K-C1,A,1.0,exact
+2,19,Kiswahili,F4-B2-Q19-KIS,K-C2,,1.0,exact
+2,20,Kiswahili,F4-B2-Q20-KIS,K-C2,C,1.0,exact
+2,21,Mathematics,F4-B2-Q21-MAT,M-A1,A,1.0,exact
+2,22,Mathematics,F4-B2-Q22-MAT,M-A1,D,1.0,exact
+2,23,Mathematics,F4-B2-Q23-MAT,M-A1,A,1.0,exact
+2,24,Mathematics,F4-B2-Q24-MAT,M-A2,B,1.0,exact
+2,25,Mathematics,F4-B2-Q25-MAT,M-A2,A,1.0,exact
+2,26,Mathematics,F4-B2-Q26-MAT,M-B1,,1.0,exact
+2,27,Mathematics,F4-B2-Q27-MAT,M-B2,A,1.0,exact
+2,28,Mathematics,F4-B2-Q28-MAT,M-B2,C,1.0,exact
+2,29,Mathematics,F4-B2-Q29-MAT,M-B3,C,0.984,fuzzy
+2,30,Mathematics,F4-B2-Q30-MAT,M-C1,A,1.0,exact
+2,31,Mathematics,F4-B2-Q31-MAT,M-C2,B,1.0,exact
+2,32,Mathematics,F4-B2-Q32-MAT,M-C2,D,1.0,exact
+2,33,Mathematics,F4-B2-Q33-MAT,M-C3,C,1.0,exact
+2,34,Social Science,F4-B2-Q34-SOC,SS-A2,A,1.0,exact
+2,35,Social Science,F4-B2-Q35-SOC,SS-A2,D,1.0,exact
+2,36,Social Science,F4-B2-Q36-SOC,SS-A1,B,1.0,exact
+2,37,Social Science,F4-B2-Q37-SOC,SS-A3,B,1.0,exact
+2,38,Social Science,F4-B2-Q38-SOC,SS-A4,C,1.0,exact
+2,39,Social Science,F4-B2-Q39-SOC,SS-B1,C,1.0,exact
+2,40,Social Science,F4-B2-Q40-SOC,SS-B2,D,1.0,exact
+2,41,Social Science,F4-B2-Q41-SOC,SS-B2,B,1.0,exact
+2,42,Social Science,F4-B2-Q42-SOC,SS-B3,A,1.0,exact
+2,43,Social Science,F4-B2-Q43-SOC,SS-B3,A,1.0,exact
+2,44,Social Science,F4-B2-Q44-SOC,SS-C2,B,1.0,exact
+2,45,Social Science,F4-B2-Q45-SOC,SS-C2,D,1.0,exact
+2,46,Social Science,F4-B2-Q46-SOC,SS-C1,C,1.0,exact
+2,47,Social Science,F4-B2-Q47-SOC,SS-C3,A,1.0,exact
+2,48,Social Science,F4-B2-Q48-SOC,SS-C4,C,1.0,exact
+2,49,Biology,F4-B2-Q49-BIO,BIO-A1,D,1.0,exact
+2,50,Biology,F4-B2-Q50-BIO,BIO-A1,D,1.0,exact
+2,51,Biology,F4-B2-Q51-BIO,BIO-A2,B,1.0,exact
+2,52,Biology,F4-B2-Q52-BIO,BIO-A2,C,1.0,exact
+2,53,Biology,F4-B2-Q53-BIO,BIO-B1,C,1.0,exact
+2,54,Biology,F4-B2-Q54-BIO,BIO-B1,B,1.0,exact
+2,55,Biology,F4-B2-Q55-BIO,BIO-B2,A,1.0,exact
+2,56,Biology,F4-B2-Q56-BIO,BIO-B2,D,1.0,exact
+2,57,Biology,F4-B2-Q57-BIO,BIO-C1,A,1.0,exact
+2,58,Biology,F4-B2-Q58-BIO,BIO-C1,B,1.0,exact
+2,59,Biology,F4-B2-Q59-BIO,BIO-C2,C,1.0,exact
+2,60,Biology,F4-B2-Q60-BIO,BIO-C2,A,1.0,exact
+2,49,Computer Studies,F4-B2-Q49-COM,COMP-A1,A,1.0,exact
+2,50,Computer Studies,F4-B2-Q50-COM,COMP-A1,D,1.0,exact
+2,51,Computer Studies,F4-B2-Q51-COM,COMP-A1,B,1.0,exact
+2,52,Computer Studies,F4-B2-Q52-COM,COMP-A1,D,1.0,exact
+2,53,Computer Studies,F4-B2-Q53-COM,COMP-B1,A,1.0,exact
+2,54,Computer Studies,F4-B2-Q54-COM,COMP-B1,A,1.0,exact
+2,55,Computer Studies,F4-B2-Q55-COM,COMP-B1,D,1.0,exact
+2,56,Computer Studies,F4-B2-Q56-COM,COMP-B1,C,1.0,exact
+2,57,Computer Studies,F4-B2-Q57-COM,COMP-C1,B,1.0,exact
+2,58,Computer Studies,F4-B2-Q58-COM,COMP-C1,C,1.0,exact
+2,59,Computer Studies,F4-B2-Q59-COM,COMP-C2,B,1.0,exact
+2,60,Computer Studies,F4-B2-Q60-COM,COMP-C2,C,1.0,exact
+3,1,English,F4-B3-Q01-ENG,E-B1,C,1.0,exact
+3,2,English,F4-B3-Q02-ENG,E-A1,B,1.0,exact
+3,3,English,F4-B3-Q03-ENG,E-A2,B,1.0,exact
+3,4,English,F4-B3-Q04-ENG,E-A3,C,1.0,exact
+3,5,English,F4-B3-Q05-ENG,E-B1,A,1.0,exact
+3,6,English,F4-B3-Q06-ENG,E-B2,,1.0,exact
+3,7,English,F4-B3-Q07-ENG,E-B3,A,1.0,exact
+3,8,English,F4-B3-Q08-ENG,E-C1,B,1.0,exact
+3,9,English,F4-B3-Q09-ENG,E-C1,A,1.0,exact
+3,10,English,F4-B3-Q10-ENG,E-C2,D,1.0,exact
+3,11,Kiswahili,F4-B3-Q11-KIS,K-B1,D,1.0,exact
+3,12,Kiswahili,F4-B3-Q12-KIS,K-A1,B,1.0,exact
+3,13,Kiswahili,F4-B3-Q13-KIS,K-A2,B,1.0,exact
+3,14,Kiswahili,F4-B3-Q14-KIS,K-A3,A,1.0,exact
+3,15,Kiswahili,F4-B3-Q15-KIS,K-B1,D,1.0,exact
+3,16,Kiswahili,F4-B3-Q16-KIS,K-B2,C,1.0,exact
+3,17,Kiswahili,F4-B3-Q17-KIS,K-B3,C,1.0,exact
+3,18,Kiswahili,F4-B3-Q18-KIS,K-C1,A,1.0,exact
+3,19,Kiswahili,F4-B3-Q19-KIS,K-C1,B,1.0,exact
+3,20,Kiswahili,F4-B3-Q20-KIS,K-C2,A,1.0,exact
+3,21,Mathematics,F4-B3-Q21-MAT,M-A1,B,1.0,exact
+3,22,Mathematics,F4-B3-Q22-MAT,M-A1,B,1.0,exact
+3,23,Mathematics,F4-B3-Q23-MAT,M-A1,A,1.0,exact
+3,24,Mathematics,F4-B3-Q24-MAT,M-A2,B,1.0,exact
+3,25,Mathematics,F4-B3-Q25-MAT,M-A2,D,1.0,exact
+3,26,Mathematics,F4-B3-Q26-MAT,M-B1,,0.993,fuzzy
+3,27,Mathematics,F4-B3-Q27-MAT,M-B2,A,1.0,exact
+3,28,Mathematics,F4-B3-Q28-MAT,M-B3,D,1.0,exact
+3,29,Mathematics,F4-B3-Q29-MAT,M-B3,A,1.0,exact
+3,30,Mathematics,F4-B3-Q30-MAT,M-C1,A,1.0,exact
+3,31,Mathematics,F4-B3-Q31-MAT,M-C2,C,1.0,exact
+3,32,Mathematics,F4-B3-Q32-MAT,M-C3,B,1.0,exact
+3,33,Mathematics,F4-B3-Q33-MAT,M-C3,C,1.0,exact
+3,34,Social Science,F4-B3-Q34-SOC,SS-A3,B,1.0,exact
+3,35,Social Science,F4-B3-Q35-SOC,SS-A3,B,1.0,exact
+3,36,Social Science,F4-B3-Q36-SOC,SS-A1,D,1.0,exact
+3,37,Social Science,F4-B3-Q37-SOC,SS-A2,C,1.0,exact
+3,38,Social Science,F4-B3-Q38-SOC,SS-A4,A,1.0,exact
+3,39,Social Science,F4-B3-Q39-SOC,SS-B1,A,1.0,exact
+3,40,Social Science,F4-B3-Q40-SOC,SS-B1,C,1.0,exact
+3,41,Social Science,F4-B3-Q41-SOC,SS-B2,C,1.0,exact
+3,42,Social Science,F4-B3-Q42-SOC,SS-B3,A,1.0,exact
+3,43,Social Science,F4-B3-Q43-SOC,SS-B3,A,1.0,exact
+3,44,Social Science,F4-B3-Q44-SOC,SS-C3,D,1.0,exact
+3,45,Social Science,F4-B3-Q45-SOC,SS-C3,D,1.0,exact
+3,46,Social Science,F4-B3-Q46-SOC,SS-C1,B,1.0,exact
+3,47,Social Science,F4-B3-Q47-SOC,SS-C2,B,1.0,exact
+3,48,Social Science,F4-B3-Q48-SOC,SS-C4,C,1.0,exact
+3,49,Biology,F4-B3-Q49-BIO,BIO-A1,C,1.0,exact
+3,50,Biology,F4-B3-Q50-BIO,BIO-A1,B,1.0,exact
+3,51,Biology,F4-B3-Q51-BIO,BIO-A2,D,1.0,exact
+3,52,Biology,F4-B3-Q52-BIO,BIO-A2,A,1.0,exact
+3,53,Biology,F4-B3-Q53-BIO,BIO-B1,B,1.0,exact
+3,54,Biology,F4-B3-Q54-BIO,BIO-B1,D,1.0,exact
+3,55,Biology,F4-B3-Q55-BIO,BIO-B2,D,1.0,exact
+3,56,Biology,F4-B3-Q56-BIO,BIO-B2,B,1.0,exact
+3,57,Biology,F4-B3-Q57-BIO,BIO-C1,C,1.0,exact
+3,58,Biology,F4-B3-Q58-BIO,BIO-C1,A,1.0,exact
+3,59,Biology,F4-B3-Q59-BIO,BIO-C2,C,1.0,exact
+3,60,Biology,F4-B3-Q60-BIO,BIO-C2,A,1.0,exact
+3,49,Computer Studies,F4-B3-Q49-COM,COMP-A1,A,1.0,exact
+3,50,Computer Studies,F4-B3-Q50-COM,COMP-A1,A,1.0,exact
+3,51,Computer Studies,F4-B3-Q51-COM,COMP-A1,D,1.0,exact
+3,52,Computer Studies,F4-B3-Q52-COM,COMP-A1,B,1.0,exact
+3,53,Computer Studies,F4-B3-Q53-COM,COMP-B1,C,1.0,exact
+3,54,Computer Studies,F4-B3-Q54-COM,COMP-B1,D,1.0,exact
+3,55,Computer Studies,F4-B3-Q55-COM,COMP-B1,B,1.0,exact
+3,56,Computer Studies,F4-B3-Q56-COM,COMP-B1,C,1.0,exact
+3,57,Computer Studies,F4-B3-Q57-COM,COMP-C1,B,1.0,exact
+3,58,Computer Studies,F4-B3-Q58-COM,COMP-C1,C,1.0,exact
+3,59,Computer Studies,F4-B3-Q59-COM,COMP-C2,A,1.0,exact
+3,60,Computer Studies,F4-B3-Q60-COM,COMP-C2,D,1.0,exact
+4,1,English,F4-B4-Q01-ENG,E-B1,C,1.0,exact
+4,2,English,F4-B4-Q02-ENG,E-A1,A,1.0,exact
+4,3,English,F4-B4-Q03-ENG,E-A2,B,1.0,exact
+4,4,English,F4-B4-Q04-ENG,E-A3,A,1.0,exact
+4,5,English,F4-B4-Q05-ENG,E-B1,,1.0,exact
+4,6,English,F4-B4-Q06-ENG,E-B2,B,1.0,exact
+4,7,English,F4-B4-Q07-ENG,E-B3,C,1.0,exact
+4,8,English,F4-B4-Q08-ENG,E-C1,B,1.0,exact
+4,9,English,F4-B4-Q09-ENG,E-C1,A,1.0,exact
+4,10,English,F4-B4-Q10-ENG,E-C2,D,1.0,exact
+4,11,Kiswahili,F4-B4-Q11-KIS,K-B1,A,1.0,exact
+4,12,Kiswahili,F4-B4-Q12-KIS,K-A1,,1.0,exact
+4,13,Kiswahili,F4-B4-Q13-KIS,K-A2,D,1.0,exact
+4,14,Kiswahili,F4-B4-Q14-KIS,K-A3,A,1.0,exact
+4,15,Kiswahili,F4-B4-Q15-KIS,K-B1,C,1.0,exact
+4,16,Kiswahili,F4-B4-Q16-KIS,K-B2,C,1.0,exact
+4,17,Kiswahili,F4-B4-Q17-KIS,K-B3,B,1.0,exact
+4,18,Kiswahili,F4-B4-Q18-KIS,K-C1,B,1.0,exact
+4,19,Kiswahili,F4-B4-Q19-KIS,K-C1,A,1.0,exact
+4,20,Kiswahili,F4-B4-Q20-KIS,K-C2,A,1.0,exact
+4,21,Mathematics,F4-B4-Q21-MAT,M-A1,D,1.0,exact
+4,22,Mathematics,F4-B4-Q22-MAT,M-A1,D,1.0,exact
+4,23,Mathematics,F4-B4-Q23-MAT,M-A1,C,1.0,exact
+4,24,Mathematics,F4-B4-Q24-MAT,M-A2,A,1.0,exact
+4,25,Mathematics,F4-B4-Q25-MAT,M-A2,A,1.0,exact
+4,26,Mathematics,F4-B4-Q26-MAT,M-B1,,1.0,exact
+4,27,Mathematics,F4-B4-Q27-MAT,M-B2,B,1.0,exact
+4,28,Mathematics,F4-B4-Q28-MAT,M-B2,A,1.0,exact
+4,29,Mathematics,F4-B4-Q29-MAT,M-B3,A,0.984,fuzzy
+4,30,Mathematics,F4-B4-Q30-MAT,M-C1,A,1.0,exact
+4,31,Mathematics,F4-B4-Q31-MAT,M-C2,C,1.0,exact
+4,32,Mathematics,F4-B4-Q32-MAT,M-C3,C,1.0,exact
+4,33,Mathematics,F4-B4-Q33-MAT,M-C3,B,1.0,exact
+4,34,Social Science,F4-B4-Q34-SOC,SS-A1,B,1.0,exact
+4,35,Social Science,F4-B4-Q35-SOC,SS-A1,B,1.0,exact
+4,36,Social Science,F4-B4-Q36-SOC,SS-A2,A,1.0,exact
+4,37,Social Science,F4-B4-Q37-SOC,SS-A3,A,1.0,exact
+4,38,Social Science,F4-B4-Q38-SOC,SS-A4,C,1.0,exact
+4,39,Social Science,F4-B4-Q39-SOC,SS-B1,C,1.0,exact
+4,40,Social Science,F4-B4-Q40-SOC,SS-B2,D,1.0,exact
+4,41,Social Science,F4-B4-Q41-SOC,SS-B2,C,1.0,exact
+4,42,Social Science,F4-B4-Q42-SOC,SS-B3,D,1.0,exact
+4,43,Social Science,F4-B4-Q43-SOC,SS-B3,D,1.0,exact
+4,44,Social Science,F4-B4-Q44-SOC,SS-C3,C,1.0,exact
+4,45,Social Science,F4-B4-Q45-SOC,SS-C3,B,1.0,exact
+4,46,Social Science,F4-B4-Q46-SOC,SS-C1,A,1.0,exact
+4,47,Social Science,F4-B4-Q47-SOC,SS-C2,A,1.0,exact
+4,48,Social Science,F4-B4-Q48-SOC,SS-C4,B,1.0,exact
+4,49,Biology,F4-B4-Q49-BIO,BIO-A1,D,1.0,exact
+4,50,Biology,F4-B4-Q50-BIO,BIO-A1,A,1.0,exact
+4,51,Biology,F4-B4-Q51-BIO,BIO-A2,C,1.0,exact
+4,52,Biology,F4-B4-Q52-BIO,BIO-A2,D,1.0,exact
+4,53,Biology,F4-B4-Q53-BIO,BIO-B1,B,1.0,exact
+4,54,Biology,F4-B4-Q54-BIO,BIO-B1,C,1.0,exact
+4,55,Biology,F4-B4-Q55-BIO,BIO-B2,D,1.0,exact
+4,56,Biology,F4-B4-Q56-BIO,BIO-B2,A,1.0,exact
+4,57,Biology,F4-B4-Q57-BIO,BIO-C1,C,1.0,exact
+4,58,Biology,F4-B4-Q58-BIO,BIO-C1,B,1.0,exact
+4,59,Biology,F4-B4-Q59-BIO,BIO-C2,B,1.0,exact
+4,60,Biology,F4-B4-Q60-BIO,BIO-C2,A,1.0,exact
+4,49,Computer Studies,F4-B4-Q49-COM,COMP-A1,A,1.0,exact
+4,50,Computer Studies,F4-B4-Q50-COM,COMP-A1,D,1.0,exact
+4,51,Computer Studies,F4-B4-Q51-COM,COMP-A1,B,1.0,exact
+4,52,Computer Studies,F4-B4-Q52-COM,COMP-A1,B,1.0,exact
+4,53,Computer Studies,F4-B4-Q53-COM,COMP-B1,C,1.0,exact
+4,54,Computer Studies,F4-B4-Q54-COM,COMP-B1,B,1.0,exact
+4,55,Computer Studies,F4-B4-Q55-COM,COMP-B1,D,1.0,exact
+4,56,Computer Studies,F4-B4-Q56-COM,COMP-B1,C,1.0,exact
+4,57,Computer Studies,F4-B4-Q57-COM,COMP-C1,D,1.0,exact
+4,58,Computer Studies,F4-B4-Q58-COM,COMP-C1,C,1.0,exact
+4,59,Computer Studies,F4-B4-Q59-COM,COMP-C2,A,1.0,exact
+4,60,Computer Studies,F4-B4-Q60-COM,COMP-C2,A,1.0,exact
+5,1,English,F4-B5-Q01-ENG,E-B1,D,1.0,exact
+5,2,English,F4-B5-Q02-ENG,E-A1,B,1.0,exact
+5,3,English,F4-B5-Q03-ENG,E-A2,A,1.0,exact
+5,4,English,F4-B5-Q04-ENG,E-A3,A,1.0,exact
+5,5,English,F4-B5-Q05-ENG,E-B1,B,1.0,exact
+5,6,English,F4-B5-Q06-ENG,E-B2,C,1.0,exact
+5,7,English,F4-B5-Q07-ENG,E-B3,D,1.0,exact
+5,8,English,F4-B5-Q08-ENG,E-C1,A,1.0,exact
+5,9,English,F4-B5-Q09-ENG,E-C2,B,1.0,exact
+5,10,English,F4-B5-Q10-ENG,E-C2,C,1.0,exact
+5,11,Kiswahili,F4-B5-Q11-KIS,K-B1,A,1.0,exact
+5,12,Kiswahili,F4-B5-Q12-KIS,K-A1,,1.0,exact
+5,13,Kiswahili,F4-B5-Q13-KIS,K-A2,A,1.0,exact
+5,14,Kiswahili,F4-B5-Q14-KIS,K-A3,C,1.0,exact
+5,15,Kiswahili,F4-B5-Q15-KIS,K-B1,B,1.0,exact
+5,16,Kiswahili,F4-B5-Q16-KIS,K-B2,A,1.0,exact
+5,17,Kiswahili,F4-B5-Q17-KIS,K-B3,B,1.0,exact
+5,18,Kiswahili,F4-B5-Q18-KIS,K-C1,,1.0,exact
+5,19,Kiswahili,F4-B5-Q19-KIS,K-C2,B,1.0,exact
+5,20,Kiswahili,F4-B5-Q20-KIS,K-C2,D,1.0,exact
+5,21,Mathematics,F4-B5-Q21-MAT,M-A1,C,1.0,exact
+5,22,Mathematics,F4-B5-Q22-MAT,M-A1,C,1.0,exact
+5,23,Mathematics,F4-B5-Q23-MAT,M-A1,A,1.0,exact
+5,24,Mathematics,F4-B5-Q24-MAT,M-A2,A,1.0,exact
+5,25,Mathematics,F4-B5-Q25-MAT,M-A2,A,1.0,exact
+5,26,Mathematics,F4-B5-Q26-MAT,M-B1,,1.0,exact
+5,27,Mathematics,F4-B5-Q27-MAT,M-B1,,1.0,exact
+5,28,Mathematics,F4-B5-Q28-MAT,M-B2,B,1.0,exact
+5,29,Mathematics,F4-B5-Q29-MAT,M-B3,B,1.0,exact
+5,30,Mathematics,F4-B5-Q30-MAT,M-C1,D,1.0,exact
+5,31,Mathematics,F4-B5-Q31-MAT,M-C2,A,1.0,exact
+5,32,Mathematics,F4-B5-Q32-MAT,M-C2,A,1.0,exact
+5,33,Mathematics,F4-B5-Q33-MAT,M-C3,B,1.0,exact
+5,34,Social Science,F4-B5-Q34-SOC,SS-A3,C,1.0,exact
+5,35,Social Science,F4-B5-Q35-SOC,SS-A3,B,1.0,exact
+5,36,Social Science,F4-B5-Q36-SOC,SS-A1,B,1.0,exact
+5,37,Social Science,F4-B5-Q37-SOC,SS-A2,D,1.0,exact
+5,38,Social Science,F4-B5-Q38-SOC,SS-A4,B,1.0,exact
+5,39,Social Science,F4-B5-Q39-SOC,SS-B1,C,1.0,exact
+5,40,Social Science,F4-B5-Q40-SOC,SS-B1,B,1.0,exact
+5,41,Social Science,F4-B5-Q41-SOC,SS-B2,A,1.0,exact
+5,42,Social Science,F4-B5-Q42-SOC,SS-B2,D,1.0,exact
+5,43,Social Science,F4-B5-Q43-SOC,SS-B3,C,1.0,exact
+5,44,Social Science,F4-B5-Q44-SOC,SS-C2,A,1.0,exact
+5,45,Social Science,F4-B5-Q45-SOC,SS-C2,D,1.0,exact
+5,46,Social Science,F4-B5-Q46-SOC,SS-C1,C,1.0,exact
+5,47,Social Science,F4-B5-Q47-SOC,SS-C3,A,1.0,exact
+5,48,Social Science,F4-B5-Q48-SOC,SS-C4,A,1.0,exact
+5,49,Biology,F4-B5-Q49-BIO,BIO-A1,C,1.0,exact
+5,50,Biology,F4-B5-Q50-BIO,BIO-A1,B,1.0,exact
+5,51,Biology,F4-B5-Q51-BIO,BIO-A2,D,1.0,exact
+5,52,Biology,F4-B5-Q52-BIO,BIO-A2,B,1.0,exact
+5,53,Biology,F4-B5-Q53-BIO,BIO-B1,A,1.0,exact
+5,54,Biology,F4-B5-Q54-BIO,BIO-B1,,1.0,exact
+5,55,Biology,F4-B5-Q55-BIO,BIO-B2,D,1.0,exact
+5,56,Biology,F4-B5-Q56-BIO,BIO-B2,C,1.0,exact
+5,57,Biology,F4-B5-Q57-BIO,BIO-C1,B,1.0,exact
+5,58,Biology,F4-B5-Q58-BIO,BIO-C1,C,1.0,exact
+5,59,Biology,F4-B5-Q59-BIO,BIO-C2,A,1.0,exact
+5,60,Biology,F4-B5-Q60-BIO,BIO-C2,A,1.0,exact
+5,49,Computer Studies,F4-B5-Q49-COM,COMP-B1,D,1.0,exact
+5,50,Computer Studies,F4-B5-Q50-COM,COMP-B1,B,1.0,exact
+5,51,Computer Studies,F4-B5-Q51-COM,COMP-B1,C,1.0,exact
+5,52,Computer Studies,F4-B5-Q52-COM,COMP-B1,C,1.0,exact
+5,53,Computer Studies,F4-B5-Q53-COM,COMP-A1,B,1.0,exact
+5,54,Computer Studies,F4-B5-Q54-COM,COMP-A1,B,1.0,exact
+5,55,Computer Studies,F4-B5-Q55-COM,COMP-A1,C,1.0,exact
+5,56,Computer Studies,F4-B5-Q56-COM,COMP-A1,A,1.0,exact
+5,57,Computer Studies,F4-B5-Q57-COM,COMP-C1,A,1.0,exact
+5,58,Computer Studies,F4-B5-Q58-COM,COMP-C1,D,1.0,exact
+5,59,Computer Studies,F4-B5-Q59-COM,COMP-C2,D,1.0,exact
+5,60,Computer Studies,F4-B5-Q60-COM,COMP-C2,A,1.0,exact
+6,1,English,F4-B6-Q01-ENG,E-B1,D,1.0,exact
+6,2,English,F4-B6-Q02-ENG,E-A1,A,1.0,exact
+6,3,English,F4-B6-Q03-ENG,E-A2,B,1.0,exact
+6,4,English,F4-B6-Q04-ENG,E-A3,A,1.0,exact
+6,5,English,F4-B6-Q05-ENG,E-B1,B,1.0,exact
+6,6,English,F4-B6-Q06-ENG,E-B2,B,1.0,exact
+6,7,English,F4-B6-Q07-ENG,E-B3,D,1.0,exact
+6,8,English,F4-B6-Q08-ENG,E-C1,A,1.0,exact
+6,9,English,F4-B6-Q09-ENG,E-C1,,1.0,exact
+6,10,English,F4-B6-Q10-ENG,E-C2,C,1.0,exact
+6,11,Kiswahili,F4-B6-Q11-KIS,K-B1,C,1.0,exact
+6,12,Kiswahili,F4-B6-Q12-KIS,K-A1,A,1.0,exact
+6,13,Kiswahili,F4-B6-Q13-KIS,K-A2,D,1.0,exact
+6,14,Kiswahili,F4-B6-Q14-KIS,K-A3,B,1.0,exact
+6,15,Kiswahili,F4-B6-Q15-KIS,K-B1,B,1.0,exact
+6,16,Kiswahili,F4-B6-Q16-KIS,K-B2,B,1.0,exact
+6,17,Kiswahili,F4-B6-Q17-KIS,K-B3,A,1.0,exact
+6,18,Kiswahili,F4-B6-Q18-KIS,K-C1,,1.0,exact
+6,19,Kiswahili,F4-B6-Q19-KIS,K-C1,,1.0,exact
+6,20,Kiswahili,F4-B6-Q20-KIS,K-C2,A,1.0,exact
+6,21,Mathematics,F4-B6-Q21-MAT,M-A1,D,1.0,exact
+6,22,Mathematics,F4-B6-Q22-MAT,M-A1,B,1.0,exact
+6,23,Mathematics,F4-B6-Q23-MAT,M-A1,C,1.0,exact
+6,24,Mathematics,F4-B6-Q24-MAT,M-A2,A,1.0,exact
+6,25,Mathematics,F4-B6-Q25-MAT,M-A2,A,1.0,exact
+6,26,Mathematics,F4-B6-Q26-MAT,M-B1,,0.993,fuzzy
+6,27,Mathematics,F4-B6-Q27-MAT,M-B2,B,1.0,exact
+6,28,Mathematics,F4-B6-Q28-MAT,M-B3,A,1.0,exact
+6,29,Mathematics,F4-B6-Q29-MAT,M-B3,A,1.0,exact
+6,30,Mathematics,F4-B6-Q30-MAT,M-C1,B,1.0,exact
+6,31,Mathematics,F4-B6-Q31-MAT,M-C1,A,1.0,exact
+6,32,Mathematics,F4-B6-Q32-MAT,M-C2,B,1.0,exact
+6,33,Mathematics,F4-B6-Q33-MAT,M-C3,C,1.0,exact
+6,34,Social Science,F4-B6-Q34-SOC,SS-A2,B,1.0,exact
+6,35,Social Science,F4-B6-Q35-SOC,SS-A2,D,1.0,exact
+6,36,Social Science,F4-B6-Q36-SOC,SS-A1,A,1.0,exact
+6,37,Social Science,F4-B6-Q37-SOC,SS-A3,B,1.0,exact
+6,38,Social Science,F4-B6-Q38-SOC,SS-A4,A,1.0,exact
+6,39,Social Science,F4-B6-Q39-SOC,SS-B1,B,1.0,exact
+6,40,Social Science,F4-B6-Q40-SOC,SS-B1,A,1.0,exact
+6,41,Social Science,F4-B6-Q41-SOC,SS-B2,A,1.0,exact
+6,42,Social Science,F4-B6-Q42-SOC,SS-B3,B,1.0,exact
+6,43,Social Science,F4-B6-Q43-SOC,SS-B3,D,1.0,exact
+6,44,Social Science,F4-B6-Q44-SOC,SS-C1,C,1.0,exact
+6,45,Social Science,F4-B6-Q45-SOC,SS-C1,C,1.0,exact
+6,46,Social Science,F4-B6-Q46-SOC,SS-C2,D,1.0,exact
+6,47,Social Science,F4-B6-Q47-SOC,SS-C3,C,1.0,exact
+6,48,Social Science,F4-B6-Q48-SOC,SS-C4,C,1.0,exact
+6,49,Biology,F4-B6-Q49-BIO,BIO-A1,D,1.0,exact
+6,50,Biology,F4-B6-Q50-BIO,BIO-A1,C,1.0,exact
+6,51,Biology,F4-B6-Q51-BIO,BIO-A2,A,1.0,exact
+6,52,Biology,F4-B6-Q52-BIO,BIO-A2,B,1.0,exact
+6,53,Biology,F4-B6-Q53-BIO,BIO-B1,A,1.0,exact
+6,54,Biology,F4-B6-Q54-BIO,BIO-B1,A,1.0,exact
+6,55,Biology,F4-B6-Q55-BIO,BIO-B2,D,1.0,exact
+6,56,Biology,F4-B6-Q56-BIO,BIO-B2,B,1.0,exact
+6,57,Biology,F4-B6-Q57-BIO,BIO-C1,C,1.0,exact
+6,58,Biology,F4-B6-Q58-BIO,BIO-C1,B,1.0,exact
+6,59,Biology,F4-B6-Q59-BIO,BIO-C2,C,1.0,exact
+6,60,Biology,F4-B6-Q60-BIO,BIO-C2,D,1.0,exact
+6,49,Computer Studies,F4-B6-Q49-COM,COMP-A1,C,1.0,exact
+6,50,Computer Studies,F4-B6-Q50-COM,COMP-A1,D,1.0,exact
+6,51,Computer Studies,F4-B6-Q51-COM,COMP-A1,D,1.0,exact
+6,52,Computer Studies,F4-B6-Q52-COM,COMP-A1,B,1.0,exact
+6,53,Computer Studies,F4-B6-Q53-COM,COMP-B1,C,1.0,exact
+6,54,Computer Studies,F4-B6-Q54-COM,COMP-B1,A,1.0,exact
+6,55,Computer Studies,F4-B6-Q55-COM,COMP-B1,D,1.0,exact
+6,56,Computer Studies,F4-B6-Q56-COM,COMP-B1,B,1.0,exact
+6,57,Computer Studies,F4-B6-Q57-COM,COMP-C1,C,1.0,exact
+6,58,Computer Studies,F4-B6-Q58-COM,COMP-C1,A,1.0,exact
+6,59,Computer Studies,F4-B6-Q59-COM,COMP-C2,A,1.0,exact
+6,60,Computer Studies,F4-B6-Q60-COM,COMP-C2,B,1.0,exact

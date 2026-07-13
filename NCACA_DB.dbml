@@ -1,0 +1,214 @@
+// ================================
+// Reference Tables
+// ================================
+
+Table schools {
+  school_id varchar [pk]
+  zec_code varchar [unique]
+  school_name varchar
+  school_type varchar
+  region varchar
+  district varchar
+  country varchar
+
+  Note: "Registry"
+}
+
+Table grade {
+  grade_id varchar [pk]
+  grade_name varchar
+
+  Note: "Reference"
+}
+
+Table cycle {
+  cycle_id varchar [pk]
+  cycle_name varchar
+  description text
+
+  Note: "Assessment Cycle & Booklets"
+}
+
+Table competency {
+  competency_id varchar [pk]
+  grade_id varchar [ref: > grade.grade_id]
+  subject varchar
+  description text
+
+  Note: "Reference"
+}
+
+// ================================
+// Registry
+// ================================
+
+Table students {
+  student_id varchar [pk]
+  school_id varchar [ref: > schools.school_id]
+  grade_id varchar [ref: > grade.grade_id]
+  student_code varchar [unique]
+  gender varchar
+  age integer
+
+  Note: "Registry"
+}
+
+Table teachers {
+  teacher_id varchar [pk]
+  school_id varchar [ref: > schools.school_id]
+  grade_id varchar [ref: > grade.grade_id]
+  teacher_code varchar
+
+  Note: "Registry"
+}
+
+Table student_disabilities {
+  student_id varchar [pk, ref: > students.student_id]
+  disability_type varchar [pk]
+
+  Note: "Registry"
+}
+
+// ================================
+// Assessment Cycle & Booklets
+// ================================
+
+Table assessment_sessions {
+  session_id varchar [pk]
+  cycle_id varchar [ref: > cycle.cycle_id]
+  school_id varchar [ref: > schools.school_id, note: "venue"]
+  assessment_date date
+  start_time time
+  mode varchar [note: "online / offline-OMR"]
+
+  Note: "Assessment Cycle & Booklets"
+}
+
+Table booklet_sets {
+  booklet_set_id varchar [pk, note: "1-N"]
+  grade_id varchar [ref: > grade.grade_id]
+  cycle_id varchar [ref: > cycle.cycle_id]
+
+  Note: "Assessment Cycle & Booklets"
+}
+
+// ================================
+// Question Bank (shared: SQ / TQ / PQ / AT)
+// ================================
+
+Table questions {
+  question_id varchar [pk]
+  qn_type varchar [note: "SQ/TQ/PQ/AT"]
+  question_text text
+  booklet_set_id varchar [ref: > booklet_sets.booklet_set_id, note: "AT only"]
+  competency_id varchar [ref: > competency.competency_id, note: "AT only"]
+  question_no integer
+  correct_option varchar
+
+  Note: "Question Bank"
+}
+
+Table options {
+  option_id varchar [pk]
+  question_id varchar [ref: > questions.question_id]
+  booklet_set_id varchar [ref: > booklet_sets.booklet_set_id]
+  option_text varchar
+
+  Note: "Question Bank"
+}
+
+// ================================
+// Achievement Test
+// flow: booklet_sets -> questions -> at_responses -> at_scores
+// ================================
+
+Table at_responses {
+  response_id varchar [pk]
+  student_id varchar [ref: > students.student_id]
+  question_id varchar [ref: > questions.question_id]
+  selected_option text [note: "supports multiple e.g. 'A,D'"]
+
+  Note: "Achievement Test"
+}
+
+Table at_scores {
+  score_id varchar [pk]
+  student_id varchar [ref: > students.student_id]
+  booklet_set_id varchar [ref: > booklet_sets.booklet_set_id]
+  competency_id varchar [ref: > competency.competency_id]
+  score decimal
+
+  Note: "Achievement Test — rolls up from at_responses"
+}
+
+// ================================
+// Contextual Responses (SQ / TQ / PQ)
+// ================================
+
+Table sq_responses {
+  sq_response_id varchar [pk]
+  school_id varchar [ref: > schools.school_id]
+  question_id varchar [ref: > questions.question_id]
+  selected_response text
+  score decimal
+
+  Note: "School Questionnaire responses"
+}
+
+Table tq_responses {
+  tq_response_id varchar [pk]
+  teacher_id varchar [ref: > teachers.teacher_id]
+  question_id varchar [ref: > questions.question_id]
+  selected_response text
+  score decimal
+
+  Note: "Teacher Questionnaire responses"
+}
+
+Table pq_responses {
+  pq_response_id varchar [pk]
+  student_id varchar [ref: > students.student_id]
+  question_id varchar [ref: > questions.question_id]
+  selected_response text
+  score decimal
+
+  Note: "Parent/Pupil Questionnaire responses"
+}
+
+// ================================
+// Table Groups (matches ERD swimlanes)
+// ================================
+
+TableGroup registry {
+  students
+  teachers
+  student_disabilities
+  schools
+}
+
+TableGroup reference {
+  grade
+  competency
+}
+
+TableGroup assessment_cycle_and_booklets {
+  cycle
+  assessment_sessions
+  booklet_sets
+}
+
+TableGroup question_bank {
+  questions
+  options
+}
+
+TableGroup achievement_test {
+  at_responses
+  at_scores
+}
+
+TableGroup contextual_responses {
+  sq_responses
+  tq_responses
+  pq_responses
+}
